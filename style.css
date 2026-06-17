@@ -1,0 +1,32 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    justify-content: space-between;
+    align-items: center;
+    height: 300px;
+    width: 300px;
+}
+.c-container{
+    border: 5px black solid;
+    background-color: aqua;
+    height: 90px;
+    width: 20px;
+    padding: 5px;
+}
+.a-container{
+    border: 5px black solid;
+    background-color: brown;
+    height: 90px;
+    width: 20px;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+}
+.c-c-c{
+    border: 5px black solid;
+    background-color: yellow;
+    height: 1px;
+    width: 1px;
+    padding: 5px;
+}
